@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MONAL.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#090D16"/>
+    </linearGradient>
+    <linearGradient id="dot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="none" stroke="#94A3B8" stroke-opacity=".18"/>
+  <text x="11" y="43" font-family="'Plus Jakarta Sans','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" letter-spacing="-1.6" fill="#F8FAFC">M</text>
+  <circle cx="48.5" cy="40" r="4.6" fill="url(#dot)"/>
+</svg>
